@@ -51,6 +51,9 @@ The dashboard includes:
 
 ---
 
+## 📷 Dashboard Preview
+![Dashboard](images/dashboard.png)
+
 ## 📁 Project Structure
 
 loan-analysis/
